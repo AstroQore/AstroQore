@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="AstroQore — the local control plane for AI coding" src="./assets/hero-light.svg" width="100%">
+  <img alt="AstroQore" src="./assets/hero-light.svg" width="100%">
 </picture>
 
 <p align="center">
