@@ -4,22 +4,7 @@
   <img alt="AstroQore" src="./assets/hero-light.svg" width="100%">
 </picture>
 
-<p align="center">
-  <strong>Building the local control plane around AI coding.</strong><br>
-  See every agent. Understand every token. Connect the models you already pay for.<br>
-  <sub>把 AI coding 的任务、用量、会话与模型入口，做成一套安静、可靠、可观察的本地基础设施。</sub>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS">
-  <img src="https://img.shields.io/badge/local--first-2ea44f?style=flat-square" alt="Local first">
-</p>
-
-## Two ways to see the system
+## Featured
 
 <table>
   <tr>
@@ -40,7 +25,7 @@
 
 <sub>The screenshots above come from each app's real demo mode: the shipping UI with synthetic or anonymized data, not generated mockups.</sub>
 
-## Six core projects
+## Core projects
 
 <table>
   <tr>
@@ -80,30 +65,6 @@
     </td>
   </tr>
 </table>
-
-## One local-first stack
-
-```text
-        ┌────────────────────── surfaces ──────────────────────┐
-        │                 Auspex · Vibe Bar                    │
-        └──────────────────────────┬────────────────────────────┘
-                                   │
-                           agent-session-kit
-                                   │
-                ┌──────────────────┴──────────────────┐
-                │                                     │
-           cursor2api                          opendesign2api
-                └────────────── OpenAI-compatible ────┘
-                                   │
-                      CPA Responses Lite rules
-```
-
-```text
-local-first          keep sensitive data close to its owner
-observable-by-design make task, failure, quota, and cost legible
-compatible-at-edges  meet existing clients at stable interfaces
-boring-when-running  engineer the excitement out of operations
-```
 
 <p align="center">
   <a href="https://github.com/AstroQore?tab=repositories"><strong>Explore all repositories →</strong></a>
